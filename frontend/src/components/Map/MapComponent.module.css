@@ -1,0 +1,58 @@
+.mapContainer {
+  height: 600px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  z-index: 1; /* Keep map below navbar */
+}
+
+.map {
+  height: 100%;
+  width: 100%;
+}
+
+.popupContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 200px;
+}
+
+.centerName {
+  color: var(--primary-dark);
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem 0;
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 0.25rem;
+}
+
+.infoRow {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.infoRow strong {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badgeContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+}
+
+.typeBadge {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.15rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}

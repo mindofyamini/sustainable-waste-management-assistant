@@ -1,0 +1,69 @@
+.card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  margin: 2rem auto;
+  border: 1px solid var(--border-glass);
+  border-top: 6px solid var(--primary-color);
+  position: relative;
+  overflow: hidden;
+  animation: slideUp 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.iconSuccess {
+  color: var(--primary-color);
+  filter: drop-shadow(0 4px 6px rgba(46, 125, 50, 0.3));
+}
+
+.iconWarning {
+  color: #ef4444; /* Red for warning/hazardous */
+  filter: drop-shadow(0 4px 6px rgba(239, 68, 68, 0.3));
+}
+
+.title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.category strong, .instructions strong, .impact strong {
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.impact {
+  background-color: var(--secondary-color);
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  margin-top: 0.5rem;
+  border-left: 4px solid var(--primary-color);
+}

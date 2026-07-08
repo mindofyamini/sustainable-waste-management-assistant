@@ -1,0 +1,33 @@
+.container {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.container h1 {
+  font-size: 6rem;
+  color: var(--primary-color);
+  margin-bottom: 0;
+}
+
+.container h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.container p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.homeBtn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.homeBtn:hover {
+  background-color: var(--primary-dark);
+}
